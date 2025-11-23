@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+
+<style>
+    .content {
+        justify-items: center;
+        align-self: center;
+    }
+
+    .big {
+        border: 1px solid black;
+        height: 50px;
+        width: 150px;
+        text-align: center;
+        align-content: center;
+    }
+
+    .small {
+        border: 1px solid black;
+        height: 50px;
+        width: 150px;
+        text-align: center;
+        align-content: center;
+    }
+
+    @media only screen and (max-width: 699px) {
+        .big {display: none;}
+        .small {display: block;}
+    }
+
+    @media only screen and (min-width: 700px) {
+        .big {display: block;}
+        .small {display: none;}
+    }
+</style>
+
+<html>
+    <div class="content">
+        <div class="big">BIG</div>
+        <div class="small">small</div>
+    </div>
+</html>

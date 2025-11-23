@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+
+<style>
+    .cards {
+        margin: 0 auto;
+        display: grid;
+        gap: 10px;
+    }
+
+    .box {
+        border: 1px solid black;
+        height: 5rem;
+    }
+
+    @media (min-width: 0px) and (max-width:479px) {
+        .cards { grid-template-columns: repeat(1, 1fr); }
+    }
+
+    @media (min-width: 480px) and (max-width: 767px) {
+      .cards { grid-template-columns: repeat(2, 1fr); }  
+    }
+
+    @media (min-width: 768px) and (max-width:1000px) {
+        .cards { grid-template-columns: repeat(3, 1fr); }
+    }
+
+</style>
+<html>
+    <div class="cards">
+        <div class="box">A</div>
+        <div class="box">B</div>
+        <div class="box">C</div>
+        <div class="box">D</div>
+        <div class="box">E</div>
+        <div class="box">F</div>
+    </div> 
+</html>

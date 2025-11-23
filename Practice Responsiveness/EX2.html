@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+
+<style>
+    .head {
+        display: grid;
+        height: 100px;
+        padding-left: 25px;
+        background-color: grey;
+        font-size: large;
+        color: white;
+        align-items: center;
+    }
+
+
+    .button {
+        justify-self: end;
+        margin-right: 25px;
+        grid-column: 5;
+    }
+
+    .mainbutton {
+        width: 100px;
+        height: 30px;
+    }
+
+    .morebutton {
+        width: 100px;
+        height: 30px;
+        display: none;
+    }
+
+    @media (max-width: 768px) {
+        .mainbutton {display: none;}
+        .morebutton {display: block;}
+    }
+
+</style>
+
+<html>
+    <!-- Setup Text and buttons -->
+    <div class="head">Logo
+        <div class="button">
+            <button class="mainbutton">Login</button>
+            <button class="mainbutton">Sign Up</button>
+            <button class="morebutton">More Options</button>
+        </div>
+    </div>
+</html>
